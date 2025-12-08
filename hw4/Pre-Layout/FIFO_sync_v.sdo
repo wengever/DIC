@@ -1,0 +1,2138 @@
+// Copyright (C) 2020  Intel Corporation. All rights reserved.
+// Your use of Intel Corporation's design tools, logic functions 
+// and other software and tools, and any partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Intel Program License 
+// Subscription Agreement, the Intel Quartus Prime License Agreement,
+// the Intel FPGA IP License Agreement, or other applicable license
+// agreement, including, without limitation, that your use is for
+// the sole purpose of programming logic devices manufactured by
+// Intel and sold by Intel or its authorized distributors.  Please
+// refer to the applicable agreement for further details, at
+// https://fpgasoftware.intel.com/eula.
+
+
+// 
+// Device: Altera EP4CE55F23A7 Package FBGA484
+// 
+
+//
+// This file contains Slow Corner delays for the design using part EP4CE55F23A7,
+// with speed grade 7, core voltage 1.2VmV, and temperature 125 Celsius
+//
+
+// 
+// This SDF file should be used for ModelSim-Altera (Verilog) only
+// 
+
+(DELAYFILE
+  (SDFVERSION "2.1")
+  (DESIGN "FIFO_sync")
+  (DATE "12/07/2025 22:30:19")
+  (VENDOR "Altera")
+  (PROGRAM "Quartus Prime")
+  (VERSION "Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition")
+  (DIVIDER .)
+  (TIMESCALE 1 ps)
+
+  (CELL
+    (CELLTYPE "cycloneive_io_obuf")
+    (INSTANCE full\~output)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (871:871:871) (829:829:829))
+        (IOPATH i o (3018:3018:3018) (2975:2975:2975))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_obuf")
+    (INSTANCE empty\~output)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (888:888:888) (860:860:860))
+        (IOPATH i o (2978:2978:2978) (2935:2935:2935))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_obuf")
+    (INSTANCE data_out\[0\]\~output)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (661:661:661) (680:680:680))
+        (IOPATH i o (2988:2988:2988) (2945:2945:2945))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_obuf")
+    (INSTANCE data_out\[1\]\~output)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (1172:1172:1172) (1148:1148:1148))
+        (IOPATH i o (2988:2988:2988) (2945:2945:2945))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_obuf")
+    (INSTANCE data_out\[2\]\~output)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (1177:1177:1177) (1179:1179:1179))
+        (IOPATH i o (3028:3028:3028) (2985:2985:2985))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_obuf")
+    (INSTANCE data_out\[3\]\~output)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (1156:1156:1156) (1148:1148:1148))
+        (IOPATH i o (2988:2988:2988) (2945:2945:2945))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_obuf")
+    (INSTANCE data_out\[4\]\~output)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (685:685:685) (707:707:707))
+        (IOPATH i o (3028:3028:3028) (2985:2985:2985))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_obuf")
+    (INSTANCE data_out\[5\]\~output)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (1554:1554:1554) (1643:1643:1643))
+        (IOPATH i o (2998:2998:2998) (2955:2955:2955))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_obuf")
+    (INSTANCE data_out\[6\]\~output)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (668:668:668) (692:692:692))
+        (IOPATH i o (3028:3028:3028) (2985:2985:2985))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_obuf")
+    (INSTANCE data_out\[7\]\~output)
+    (DELAY
+      (ABSOLUTE
+        (PORT i (717:717:717) (737:737:737))
+        (IOPATH i o (2988:2988:2988) (2945:2945:2945))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_ibuf")
+    (INSTANCE clk\~input)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (705:705:705) (821:821:821))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_clkctrl")
+    (INSTANCE clk\~inputclkctrl)
+    (DELAY
+      (ABSOLUTE
+        (PORT inclk[0] (180:180:180) (163:163:163))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_ibuf")
+    (INSTANCE rd_en\~input)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (694:694:694) (809:809:809))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE cnt\[0\]\~6)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (295:295:295) (391:391:391))
+        (IOPATH datab combout (433:433:433) (445:445:445))
+        (IOPATH datab cout (541:541:541) (395:395:395))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_ibuf")
+    (INSTANCE rst\~input)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (705:705:705) (821:821:821))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_clkctrl")
+    (INSTANCE rst\~inputclkctrl)
+    (DELAY
+      (ABSOLUTE
+        (PORT inclk[0] (180:180:180) (163:163:163))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_ibuf")
+    (INSTANCE wr_en\~input)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (684:684:684) (799:799:799))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE Equal0\~0)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (485:485:485) (549:549:549))
+        (PORT datab (294:294:294) (391:391:391))
+        (PORT datac (261:261:261) (352:352:352))
+        (PORT datad (267:267:267) (346:346:346))
+        (IOPATH dataa combout (424:424:424) (446:446:446))
+        (IOPATH datab combout (425:425:425) (449:449:449))
+        (IOPATH datac combout (294:294:294) (291:291:291))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE always0\~0)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (347:347:347) (460:460:460))
+        (PORT datab (330:330:330) (440:440:440))
+        (PORT datac (3643:3643:3643) (3870:3870:3870))
+        (PORT datad (237:237:237) (274:274:274))
+        (IOPATH dataa combout (365:365:365) (369:369:369))
+        (IOPATH datab combout (365:365:365) (376:376:376))
+        (IOPATH datac combout (297:297:297) (292:292:292))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE rd_ptr\[0\]\~0)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (3743:3743:3743) (3990:3990:3990))
+        (PORT datab (327:327:327) (437:437:437))
+        (PORT datac (308:308:308) (411:411:411))
+        (PORT datad (243:243:243) (280:280:280))
+        (IOPATH dataa combout (432:432:432) (442:442:442))
+        (IOPATH datab combout (365:365:365) (376:376:376))
+        (IOPATH datac combout (294:294:294) (292:292:292))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE WideNor0\~0)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (269:269:269) (321:321:321))
+        (PORT datad (234:234:234) (261:261:261))
+        (IOPATH dataa combout (432:432:432) (442:442:442))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE cnt\[0\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2021:2021:2021) (2031:2031:2031))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT clrn (2052:2052:2052) (2040:2040:2040))
+        (PORT ena (974:974:974) (976:976:976))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE cnt\[1\]\~8)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (271:271:271) (340:340:340))
+        (PORT datab (310:310:310) (403:403:403))
+        (IOPATH dataa combout (416:416:416) (442:442:442))
+        (IOPATH dataa cout (526:526:526) (386:386:386))
+        (IOPATH datab combout (442:442:442) (452:452:452))
+        (IOPATH datab cout (541:541:541) (395:395:395))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+        (IOPATH cin combout (553:553:553) (531:531:531))
+        (IOPATH cin cout (70:70:70) (70:70:70))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE cnt\[1\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2021:2021:2021) (2031:2031:2031))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT clrn (2052:2052:2052) (2040:2040:2040))
+        (PORT ena (974:974:974) (976:976:976))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE cnt\[2\]\~10)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (270:270:270) (341:341:341))
+        (PORT datab (294:294:294) (392:392:392))
+        (IOPATH dataa combout (430:430:430) (447:447:447))
+        (IOPATH dataa cout (526:526:526) (386:386:386))
+        (IOPATH datab combout (419:419:419) (445:445:445))
+        (IOPATH datab cout (541:541:541) (395:395:395))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+        (IOPATH cin combout (553:553:553) (531:531:531))
+        (IOPATH cin cout (70:70:70) (70:70:70))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE cnt\[2\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2021:2021:2021) (2031:2031:2031))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT clrn (2052:2052:2052) (2040:2040:2040))
+        (PORT ena (974:974:974) (976:976:976))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE cnt\[3\]\~12)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (269:269:269) (341:341:341))
+        (PORT datab (294:294:294) (390:390:390))
+        (IOPATH dataa combout (416:416:416) (442:442:442))
+        (IOPATH dataa cout (526:526:526) (386:386:386))
+        (IOPATH datab combout (442:442:442) (452:452:452))
+        (IOPATH datab cout (541:541:541) (395:395:395))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+        (IOPATH cin combout (553:553:553) (531:531:531))
+        (IOPATH cin cout (70:70:70) (70:70:70))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE cnt\[3\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2021:2021:2021) (2031:2031:2031))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT clrn (2052:2052:2052) (2040:2040:2040))
+        (PORT ena (974:974:974) (976:976:976))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE cnt\[4\]\~14)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (270:270:270) (339:339:339))
+        (PORT datab (473:473:473) (548:548:548))
+        (IOPATH dataa combout (430:430:430) (447:447:447))
+        (IOPATH dataa cout (526:526:526) (386:386:386))
+        (IOPATH datab combout (419:419:419) (445:445:445))
+        (IOPATH datab cout (541:541:541) (395:395:395))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+        (IOPATH cin combout (553:553:553) (531:531:531))
+        (IOPATH cin cout (70:70:70) (70:70:70))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE cnt\[4\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2021:2021:2021) (2031:2031:2031))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT clrn (2052:2052:2052) (2040:2040:2040))
+        (PORT ena (974:974:974) (976:976:976))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE Equal2\~0)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (3495:3495:3495) (3760:3760:3760))
+        (PORT datac (308:308:308) (417:417:417))
+        (PORT datad (296:296:296) (396:396:396))
+        (IOPATH datab combout (442:442:442) (452:452:452))
+        (IOPATH datac combout (294:294:294) (292:292:292))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE Equal2\~1)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (237:237:237) (287:287:287))
+        (PORT datab (3495:3495:3495) (3760:3760:3760))
+        (PORT datac (3644:3644:3644) (3872:3872:3872))
+        (PORT datad (239:239:239) (277:277:277))
+        (IOPATH dataa combout (372:372:372) (369:369:369))
+        (IOPATH datab combout (442:442:442) (452:452:452))
+        (IOPATH datac combout (297:297:297) (292:292:292))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE cnt\[5\]\~16)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (328:328:328) (441:441:441))
+        (PORT datad (240:240:240) (288:288:288))
+        (IOPATH datab combout (460:460:460) (460:460:460))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+        (IOPATH cin combout (553:553:553) (531:531:531))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE cnt\[5\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2021:2021:2021) (2031:2031:2031))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT clrn (2052:2052:2052) (2040:2040:2040))
+        (PORT ena (974:974:974) (976:976:976))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE Equal0\~1)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (327:327:327) (436:436:436))
+        (PORT datac (307:307:307) (410:410:410))
+        (PORT datad (243:243:243) (280:280:280))
+        (IOPATH datab combout (372:372:372) (376:376:376))
+        (IOPATH datac combout (294:294:294) (291:291:291))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE Equal1\~0)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (329:329:329) (439:439:439))
+        (PORT datac (309:309:309) (413:413:413))
+        (PORT datad (236:236:236) (273:273:273))
+        (IOPATH datab combout (406:406:406) (394:394:394))
+        (IOPATH datac combout (294:294:294) (291:291:291))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem\~0)
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2029:2029:2029))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT clrn (2051:2051:2051) (2038:2038:2038))
+        (PORT ena (1522:1522:1522) (1489:1489:1489))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_ibuf")
+    (INSTANCE data_in\[0\]\~input)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (694:694:694) (809:809:809))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem\~1feeder)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (3763:3763:3763) (4080:4080:4080))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE wr_ptr\[0\]\~4)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (745:745:745) (749:749:749))
+        (IOPATH datac combout (424:424:424) (448:448:448))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE wr_ptr\[0\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2013:2013:2013) (2023:2023:2023))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT clrn (2044:2044:2044) (2032:2032:2032))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE wr_ptr\[1\]\~5)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (329:329:329) (438:438:438))
+        (PORT datab (327:327:327) (428:428:428))
+        (IOPATH dataa combout (415:415:415) (442:442:442))
+        (IOPATH dataa cout (526:526:526) (386:386:386))
+        (IOPATH datab combout (419:419:419) (445:445:445))
+        (IOPATH datab cout (541:541:541) (395:395:395))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE wr_ptr\[1\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2013:2013:2013) (2023:2023:2023))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT clrn (2044:2044:2044) (2032:2032:2032))
+        (PORT ena (1477:1477:1477) (1442:1442:1442))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE wr_ptr\[2\]\~7)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (328:328:328) (435:435:435))
+        (IOPATH dataa combout (430:430:430) (447:447:447))
+        (IOPATH dataa cout (526:526:526) (386:386:386))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+        (IOPATH cin combout (553:553:553) (531:531:531))
+        (IOPATH cin cout (70:70:70) (70:70:70))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE wr_ptr\[2\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2013:2013:2013) (2023:2023:2023))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT clrn (2044:2044:2044) (2032:2032:2032))
+        (PORT ena (1477:1477:1477) (1442:1442:1442))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE wr_ptr\[3\]\~9)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (327:327:327) (424:424:424))
+        (IOPATH datab combout (433:433:433) (445:445:445))
+        (IOPATH datab cout (541:541:541) (395:395:395))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+        (IOPATH cin combout (553:553:553) (531:531:531))
+        (IOPATH cin cout (70:70:70) (70:70:70))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE wr_ptr\[3\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2013:2013:2013) (2023:2023:2023))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT clrn (2044:2044:2044) (2032:2032:2032))
+        (PORT ena (1477:1477:1477) (1442:1442:1442))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem\~13)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (328:328:328) (433:433:433))
+        (PORT datab (328:328:328) (425:425:425))
+        (PORT datac (295:295:295) (391:391:391))
+        (PORT datad (300:300:300) (381:381:381))
+        (IOPATH dataa combout (424:424:424) (446:446:446))
+        (IOPATH datab combout (425:425:425) (449:449:449))
+        (IOPATH datac combout (294:294:294) (291:291:291))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE wr_ptr\[4\]\~11)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (320:320:320) (425:425:425))
+        (IOPATH dataa combout (432:432:432) (447:447:447))
+        (IOPATH cin combout (553:553:553) (531:531:531))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE wr_ptr\[4\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2013:2013:2013) (2023:2023:2023))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT clrn (2044:2044:2044) (2032:2032:2032))
+        (PORT ena (1477:1477:1477) (1442:1442:1442))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem\~14)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (2290:2290:2290) (2278:2278:2278))
+        (PORT datab (715:715:715) (731:731:731))
+        (PORT datac (786:786:786) (861:861:861))
+        (PORT datad (239:239:239) (271:271:271))
+        (IOPATH dataa combout (393:393:393) (389:389:389))
+        (IOPATH datab combout (372:372:372) (376:376:376))
+        (IOPATH datac combout (294:294:294) (291:291:291))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem\~1)
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2030:2030:2030))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT ena (1094:1094:1094) (1065:1065:1065))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE comb\~0)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (1788:1788:1788) (1759:1759:1759))
+        (PORT datad (744:744:744) (745:745:745))
+        (IOPATH datab combout (406:406:406) (402:402:402))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE rd_ptr\[0\]\~1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH datac combout (424:424:424) (448:448:448))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE rd_ptr\[0\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2012:2012:2012) (2022:2022:2022))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT clrn (2043:2043:2043) (2031:2031:2031))
+        (PORT ena (1797:1797:1797) (1753:1753:1753))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE rd_ptr\[0\]\~_wirecell)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (483:483:483) (557:557:557))
+        (IOPATH datab combout (460:460:460) (460:460:460))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE rd_ptr\[1\]\~feeder)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (236:236:236) (280:280:280))
+        (IOPATH datac combout (297:297:297) (292:292:292))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE rd_ptr\[1\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2012:2012:2012) (2022:2022:2022))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT clrn (2043:2043:2043) (2031:2031:2031))
+        (PORT ena (1797:1797:1797) (1753:1753:1753))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE Add1\~0)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (312:312:312) (413:413:413))
+        (PORT datad (317:317:317) (407:407:407))
+        (IOPATH datab combout (433:433:433) (445:445:445))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE rd_ptr\[2\]\~feeder)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (238:238:238) (281:281:281))
+        (IOPATH datac combout (297:297:297) (292:292:292))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE rd_ptr\[2\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2012:2012:2012) (2022:2022:2022))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT clrn (2043:2043:2043) (2031:2031:2031))
+        (PORT ena (1797:1797:1797) (1753:1753:1753))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE Add1\~1)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (349:349:349) (461:461:461))
+        (PORT datab (306:306:306) (407:407:407))
+        (PORT datad (283:283:283) (370:370:370))
+        (IOPATH dataa combout (393:393:393) (398:398:398))
+        (IOPATH datab combout (433:433:433) (445:445:445))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE rd_ptr\[3\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2012:2012:2012) (2022:2022:2022))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT clrn (2043:2043:2043) (2031:2031:2031))
+        (PORT ena (1797:1797:1797) (1753:1753:1753))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE Add1\~2)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (346:346:346) (460:460:460))
+        (PORT datab (304:304:304) (406:406:406))
+        (PORT datad (282:282:282) (373:373:373))
+        (IOPATH dataa combout (391:391:391) (398:398:398))
+        (IOPATH datab combout (402:402:402) (402:402:402))
+        (IOPATH datac combout (424:424:424) (448:448:448))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE rd_ptr\[4\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2012:2012:2012) (2022:2022:2022))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT clrn (2043:2043:2043) (2031:2031:2031))
+        (PORT ena (1797:1797:1797) (1753:1753:1753))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE Add1\~3)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (288:288:288) (384:384:384))
+        (PORT datab (312:312:312) (412:412:412))
+        (PORT datac (269:269:269) (365:365:365))
+        (PORT datad (312:312:312) (401:401:401))
+        (IOPATH dataa combout (365:365:365) (369:369:369))
+        (IOPATH datab combout (365:365:365) (376:376:376))
+        (IOPATH datac combout (294:294:294) (292:292:292))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE Add1\~4)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (370:370:370) (381:381:381))
+        (IOPATH datac combout (424:424:424) (448:448:448))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_ibuf")
+    (INSTANCE data_in\[1\]\~input)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (654:654:654) (769:769:769))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_ibuf")
+    (INSTANCE data_in\[2\]\~input)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (664:664:664) (779:779:779))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_ibuf")
+    (INSTANCE data_in\[3\]\~input)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (644:644:644) (759:759:759))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_ibuf")
+    (INSTANCE data_in\[4\]\~input)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (664:664:664) (779:779:779))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_ibuf")
+    (INSTANCE data_in\[5\]\~input)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (684:684:684) (799:799:799))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_ibuf")
+    (INSTANCE data_in\[6\]\~input)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (684:684:684) (799:799:799))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_io_ibuf")
+    (INSTANCE data_in\[7\]\~input)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH i o (664:664:664) (779:779:779))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_ram_register")
+    (INSTANCE mem_rtl_0\|auto_generated\|ram_block1a0.datain_a_register)
+    (DELAY
+      (ABSOLUTE
+        (PORT d[0] (3847:3847:3847) (4150:4150:4150))
+        (PORT d[1] (3590:3590:3590) (3860:3860:3860))
+        (PORT d[2] (3496:3496:3496) (3748:3748:3748))
+        (PORT d[3] (3576:3576:3576) (3846:3846:3846))
+        (PORT d[4] (3562:3562:3562) (3829:3829:3829))
+        (PORT d[5] (3544:3544:3544) (3793:3793:3793))
+        (PORT d[6] (3529:3529:3529) (3776:3776:3776))
+        (PORT d[7] (3780:3780:3780) (4054:4054:4054))
+        (PORT clk (2408:2408:2408) (2430:2430:2430))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (229:229:229))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_ram_register")
+    (INSTANCE mem_rtl_0\|auto_generated\|ram_block1a0.addr_a_register)
+    (DELAY
+      (ABSOLUTE
+        (PORT d[0] (1274:1274:1274) (1278:1278:1278))
+        (PORT d[1] (836:836:836) (893:893:893))
+        (PORT d[2] (1163:1163:1163) (1200:1200:1200))
+        (PORT d[3] (836:836:836) (890:890:890))
+        (PORT d[4] (835:835:835) (895:895:895))
+        (PORT clk (2403:2403:2403) (2426:2426:2426))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (229:229:229))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_ram_register")
+    (INSTANCE mem_rtl_0\|auto_generated\|ram_block1a0.we_a_register)
+    (DELAY
+      (ABSOLUTE
+        (PORT d[0] (1095:1095:1095) (1026:1026:1026))
+        (PORT clk (2403:2403:2403) (2426:2426:2426))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (229:229:229))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_ram_register")
+    (INSTANCE mem_rtl_0\|auto_generated\|ram_block1a0.active_core_port_a)
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2408:2408:2408) (2430:2430:2430))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_ram_pulse_generator")
+    (INSTANCE mem_rtl_0\|auto_generated\|ram_block1a0.wpgen_a)
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (3557:3557:3557) (3579:3579:3579))
+        (IOPATH (posedge clk) pulse (0:0:0) (2500:2500:2500))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_ram_pulse_generator")
+    (INSTANCE mem_rtl_0\|auto_generated\|ram_block1a0.rpgen_a)
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2409:2409:2409) (2431:2431:2431))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_ram_pulse_generator")
+    (INSTANCE mem_rtl_0\|auto_generated\|ram_block1a0.ftpgen_a)
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2409:2409:2409) (2431:2431:2431))
+        (IOPATH (posedge clk) pulse (0:0:0) (3134:3134:3134))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_ram_pulse_generator")
+    (INSTANCE mem_rtl_0\|auto_generated\|ram_block1a0.rwpgen_a)
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2409:2409:2409) (2431:2431:2431))
+        (IOPATH (posedge clk) pulse (0:0:0) (3134:3134:3134))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_ram_register")
+    (INSTANCE mem_rtl_0\|auto_generated\|ram_block1a0.addr_b_register)
+    (DELAY
+      (ABSOLUTE
+        (PORT d[0] (463:463:463) (480:480:480))
+        (PORT d[1] (822:822:822) (832:832:832))
+        (PORT d[2] (856:856:856) (868:868:868))
+        (PORT d[3] (830:830:830) (842:842:842))
+        (PORT d[4] (793:793:793) (806:806:806))
+        (PORT clk (2405:2405:2405) (2428:2428:2428))
+        (PORT stall (1112:1112:1112) (1164:1164:1164))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (229:229:229))
+      (HOLD stall (posedge clk) (229:229:229))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_ram_register")
+    (INSTANCE mem_rtl_0\|auto_generated\|ram_block1a0.active_core_port_b)
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2405:2405:2405) (2428:2428:2428))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_ram_pulse_generator")
+    (INSTANCE mem_rtl_0\|auto_generated\|ram_block1a0.rpgen_b)
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2406:2406:2406) (2429:2429:2429))
+        (IOPATH (posedge clk) pulse (0:0:0) (2970:2970:2970))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_ram_pulse_generator")
+    (INSTANCE mem_rtl_0\|auto_generated\|ram_block1a0.ftpgen_b)
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2406:2406:2406) (2429:2429:2429))
+        (IOPATH (posedge clk) pulse (0:0:0) (3173:3173:3173))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_ram_pulse_generator")
+    (INSTANCE mem_rtl_0\|auto_generated\|ram_block1a0.rwpgen_b)
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2406:2406:2406) (2429:2429:2429))
+        (IOPATH (posedge clk) pulse (0:0:0) (3173:3173:3173))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE data_out_r\[0\]\~0)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (359:359:359) (486:486:486))
+        (PORT datab (492:492:492) (552:552:552))
+        (PORT datad (732:732:732) (736:736:736))
+        (IOPATH dataa combout (448:448:448) (456:456:456))
+        (IOPATH datab combout (433:433:433) (422:422:422))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem_rtl_0_bypass\[11\]\~feeder)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (3763:3763:3763) (4080:4080:4080))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem_rtl_0_bypass\[11\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2030:2030:2030))
+        (PORT d (89:89:89) (109:109:109))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem_rtl_0_bypass\[0\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2013:2013:2013) (2023:2023:2023))
+        (PORT asdata (646:646:646) (680:680:680))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD asdata (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem_rtl_0_bypass\[10\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2012:2012:2012) (2022:2022:2022))
+        (PORT asdata (808:808:808) (818:818:818))
+        (PORT clrn (2043:2043:2043) (2031:2031:2031))
+        (PORT ena (1797:1797:1797) (1753:1753:1753))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD asdata (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem_rtl_0_bypass\[9\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2013:2013:2013) (2023:2023:2023))
+        (PORT asdata (704:704:704) (795:795:795))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD asdata (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem\~11)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (494:494:494) (559:559:559))
+        (PORT datad (416:416:416) (469:469:469))
+        (IOPATH dataa combout (432:432:432) (442:442:442))
+        (IOPATH datac combout (424:424:424) (448:448:448))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem_rtl_0_bypass\[1\]\~feeder)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (300:300:300) (389:389:389))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem_rtl_0_bypass\[1\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2013:2013:2013) (2023:2023:2023))
+        (PORT d (89:89:89) (109:109:109))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem_rtl_0_bypass\[3\]\~feeder)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (299:299:299) (386:386:386))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem_rtl_0_bypass\[3\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2013:2013:2013) (2023:2023:2023))
+        (PORT d (89:89:89) (109:109:109))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem_rtl_0_bypass\[4\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2012:2012:2012) (2022:2022:2022))
+        (PORT asdata (655:655:655) (693:693:693))
+        (PORT clrn (2043:2043:2043) (2031:2031:2031))
+        (PORT ena (1797:1797:1797) (1753:1753:1753))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD asdata (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem_rtl_0_bypass\[2\]\~0)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (317:317:317) (407:407:407))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem_rtl_0_bypass\[2\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2012:2012:2012) (2022:2022:2022))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT clrn (2043:2043:2043) (2031:2031:2031))
+        (PORT ena (1797:1797:1797) (1753:1753:1753))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem\~9)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (499:499:499) (562:562:562))
+        (PORT datab (446:446:446) (517:517:517))
+        (PORT datad (418:418:418) (480:480:480))
+        (IOPATH dataa combout (430:430:430) (447:447:447))
+        (IOPATH datab combout (425:425:425) (449:449:449))
+        (IOPATH datac combout (424:424:424) (448:448:448))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem_rtl_0_bypass\[7\]\~feeder)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (299:299:299) (386:386:386))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem_rtl_0_bypass\[7\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2013:2013:2013) (2023:2023:2023))
+        (PORT d (89:89:89) (109:109:109))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem_rtl_0_bypass\[5\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2013:2013:2013) (2023:2023:2023))
+        (PORT asdata (714:714:714) (807:807:807))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD asdata (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem_rtl_0_bypass\[6\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2012:2012:2012) (2022:2022:2022))
+        (PORT asdata (656:656:656) (695:695:695))
+        (PORT clrn (2043:2043:2043) (2031:2031:2031))
+        (PORT ena (1797:1797:1797) (1753:1753:1753))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD asdata (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem_rtl_0_bypass\[8\]\~feeder)
+    (DELAY
+      (ABSOLUTE
+        (PORT datac (376:376:376) (402:402:402))
+        (IOPATH datac combout (297:297:297) (292:292:292))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem_rtl_0_bypass\[8\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2012:2012:2012) (2022:2022:2022))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT clrn (2043:2043:2043) (2031:2031:2031))
+        (PORT ena (1797:1797:1797) (1753:1753:1753))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem\~10)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (494:494:494) (562:562:562))
+        (PORT datab (488:488:488) (547:547:547))
+        (PORT datad (258:258:258) (333:333:333))
+        (IOPATH dataa combout (430:430:430) (447:447:447))
+        (IOPATH datab combout (425:425:425) (449:449:449))
+        (IOPATH datac combout (424:424:424) (448:448:448))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem\~12)
+    (DELAY
+      (ABSOLUTE
+        (PORT datab (704:704:704) (727:727:727))
+        (PORT datac (681:681:681) (680:680:680))
+        (PORT datad (704:704:704) (700:700:700))
+        (IOPATH datab combout (374:374:374) (376:376:376))
+        (IOPATH datac combout (294:294:294) (292:292:292))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE data_out_r\[0\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2029:2029:2029))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT asdata (869:869:869) (926:926:926))
+        (PORT clrn (2051:2051:2051) (2038:2038:2038))
+        (PORT sclr (1318:1318:1318) (1351:1351:1351))
+        (PORT sload (937:937:937) (1028:1028:1028))
+        (PORT ena (4413:4413:4413) (4609:4609:4609))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD sclr (posedge clk) (189:189:189))
+      (HOLD sload (posedge clk) (189:189:189))
+      (HOLD asdata (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem\~2feeder)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (3522:3522:3522) (3803:3803:3803))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem\~2)
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2030:2030:2030))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT ena (1094:1094:1094) (1065:1065:1065))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE data_out_r\[1\]\~1)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (469:469:469) (535:535:535))
+        (PORT datab (490:490:490) (572:572:572))
+        (PORT datad (978:978:978) (963:963:963))
+        (IOPATH dataa combout (432:432:432) (423:423:423))
+        (IOPATH datab combout (460:460:460) (460:460:460))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem_rtl_0_bypass\[12\]\~feeder)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (3522:3522:3522) (3804:3804:3804))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem_rtl_0_bypass\[12\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2030:2030:2030))
+        (PORT d (89:89:89) (109:109:109))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE data_out_r\[1\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2029:2029:2029))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT asdata (1169:1169:1169) (1210:1210:1210))
+        (PORT clrn (2051:2051:2051) (2038:2038:2038))
+        (PORT sclr (1318:1318:1318) (1351:1351:1351))
+        (PORT sload (937:937:937) (1028:1028:1028))
+        (PORT ena (4413:4413:4413) (4609:4609:4609))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD sclr (posedge clk) (189:189:189))
+      (HOLD sload (posedge clk) (189:189:189))
+      (HOLD asdata (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem\~3feeder)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (3446:3446:3446) (3716:3716:3716))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem\~3)
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2030:2030:2030))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT ena (1094:1094:1094) (1065:1065:1065))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE data_out_r\[2\]\~2)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (497:497:497) (563:563:563))
+        (PORT datab (490:490:490) (573:573:573))
+        (PORT datad (737:737:737) (731:731:731))
+        (IOPATH dataa combout (432:432:432) (423:423:423))
+        (IOPATH datab combout (460:460:460) (460:460:460))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem_rtl_0_bypass\[13\]\~feeder)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (3445:3445:3445) (3715:3715:3715))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem_rtl_0_bypass\[13\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2030:2030:2030))
+        (PORT d (89:89:89) (109:109:109))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE data_out_r\[2\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2029:2029:2029))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT asdata (1138:1138:1138) (1163:1163:1163))
+        (PORT clrn (2051:2051:2051) (2038:2038:2038))
+        (PORT sclr (1318:1318:1318) (1351:1351:1351))
+        (PORT sload (937:937:937) (1028:1028:1028))
+        (PORT ena (4413:4413:4413) (4609:4609:4609))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD sclr (posedge clk) (189:189:189))
+      (HOLD sload (posedge clk) (189:189:189))
+      (HOLD asdata (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem\~4feeder)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (3542:3542:3542) (3829:3829:3829))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem\~4)
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2030:2030:2030))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT ena (1094:1094:1094) (1065:1065:1065))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE data_out_r\[3\]\~3)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (358:358:358) (483:483:483))
+        (PORT datab (733:733:733) (767:767:767))
+        (PORT datad (732:732:732) (736:736:736))
+        (IOPATH dataa combout (448:448:448) (456:456:456))
+        (IOPATH datab combout (433:433:433) (422:422:422))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem_rtl_0_bypass\[14\]\~feeder)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (3541:3541:3541) (3828:3828:3828))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem_rtl_0_bypass\[14\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2030:2030:2030))
+        (PORT d (89:89:89) (109:109:109))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE data_out_r\[3\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2029:2029:2029))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT asdata (1118:1118:1118) (1150:1150:1150))
+        (PORT clrn (2051:2051:2051) (2038:2038:2038))
+        (PORT sclr (1318:1318:1318) (1351:1351:1351))
+        (PORT sload (937:937:937) (1028:1028:1028))
+        (PORT ena (4413:4413:4413) (4609:4609:4609))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD sclr (posedge clk) (189:189:189))
+      (HOLD sload (posedge clk) (189:189:189))
+      (HOLD asdata (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem\~5feeder)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (3518:3518:3518) (3797:3797:3797))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem\~5)
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2030:2030:2030))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT ena (1094:1094:1094) (1065:1065:1065))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE data_out_r\[4\]\~4)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (355:355:355) (481:481:481))
+        (PORT datab (1449:1449:1449) (1466:1466:1466))
+        (PORT datad (765:765:765) (764:764:764))
+        (IOPATH dataa combout (448:448:448) (456:456:456))
+        (IOPATH datab combout (433:433:433) (422:422:422))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem_rtl_0_bypass\[15\]\~feeder)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (3517:3517:3517) (3797:3797:3797))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem_rtl_0_bypass\[15\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2030:2030:2030))
+        (PORT d (89:89:89) (109:109:109))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE data_out_r\[4\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2029:2029:2029))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT asdata (1158:1158:1158) (1207:1207:1207))
+        (PORT clrn (2051:2051:2051) (2038:2038:2038))
+        (PORT sclr (1318:1318:1318) (1351:1351:1351))
+        (PORT sload (937:937:937) (1028:1028:1028))
+        (PORT ena (4413:4413:4413) (4609:4609:4609))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD sclr (posedge clk) (189:189:189))
+      (HOLD sload (posedge clk) (189:189:189))
+      (HOLD asdata (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem\~6feeder)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (3461:3461:3461) (3728:3728:3728))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem\~6)
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2030:2030:2030))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT ena (1094:1094:1094) (1065:1065:1065))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE data_out_r\[5\]\~5)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (355:355:355) (480:480:480))
+        (PORT datab (762:762:762) (807:807:807))
+        (PORT datad (735:735:735) (741:741:741))
+        (IOPATH dataa combout (448:448:448) (456:456:456))
+        (IOPATH datab combout (433:433:433) (422:422:422))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem_rtl_0_bypass\[16\]\~feeder)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (3462:3462:3462) (3732:3732:3732))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem_rtl_0_bypass\[16\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2030:2030:2030))
+        (PORT d (89:89:89) (109:109:109))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE data_out_r\[5\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2029:2029:2029))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT asdata (1148:1148:1148) (1173:1173:1173))
+        (PORT clrn (2051:2051:2051) (2038:2038:2038))
+        (PORT sclr (1318:1318:1318) (1351:1351:1351))
+        (PORT sload (937:937:937) (1028:1028:1028))
+        (PORT ena (4413:4413:4413) (4609:4609:4609))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD sclr (posedge clk) (189:189:189))
+      (HOLD sload (posedge clk) (189:189:189))
+      (HOLD asdata (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem\~7feeder)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (3476:3476:3476) (3741:3741:3741))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem\~7)
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2030:2030:2030))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT ena (1094:1094:1094) (1065:1065:1065))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE data_out_r\[6\]\~6)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (358:358:358) (483:483:483))
+        (PORT datab (1049:1049:1049) (1069:1069:1069))
+        (PORT datad (725:725:725) (729:729:729))
+        (IOPATH dataa combout (448:448:448) (456:456:456))
+        (IOPATH datab combout (433:433:433) (422:422:422))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem_rtl_0_bypass\[17\]\~feeder)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (3478:3478:3478) (3739:3739:3739))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem_rtl_0_bypass\[17\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2030:2030:2030))
+        (PORT d (89:89:89) (109:109:109))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE data_out_r\[6\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2029:2029:2029))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT asdata (1115:1115:1115) (1149:1149:1149))
+        (PORT clrn (2051:2051:2051) (2038:2038:2038))
+        (PORT sclr (1318:1318:1318) (1351:1351:1351))
+        (PORT sload (937:937:937) (1028:1028:1028))
+        (PORT ena (4413:4413:4413) (4609:4609:4609))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD sclr (posedge clk) (189:189:189))
+      (HOLD sload (posedge clk) (189:189:189))
+      (HOLD asdata (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem\~8feeder)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (3768:3768:3768) (4053:4053:4053))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem\~8)
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2030:2030:2030))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT ena (1094:1094:1094) (1065:1065:1065))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE data_out_r\[7\]\~7)
+    (DELAY
+      (ABSOLUTE
+        (PORT dataa (359:359:359) (486:486:486))
+        (PORT datab (1000:1000:1000) (1040:1040:1040))
+        (PORT datad (733:733:733) (740:740:740))
+        (IOPATH dataa combout (448:448:448) (456:456:456))
+        (IOPATH datab combout (433:433:433) (422:422:422))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "cycloneive_lcell_comb")
+    (INSTANCE mem_rtl_0_bypass\[18\]\~feeder)
+    (DELAY
+      (ABSOLUTE
+        (PORT datad (3768:3768:3768) (4053:4053:4053))
+        (IOPATH datad combout (160:160:160) (145:145:145))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE mem_rtl_0_bypass\[18\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2030:2030:2030))
+        (PORT d (89:89:89) (109:109:109))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+    )
+  )
+  (CELL
+    (CELLTYPE "dffeas")
+    (INSTANCE data_out_r\[7\])
+    (DELAY
+      (ABSOLUTE
+        (PORT clk (2020:2020:2020) (2029:2029:2029))
+        (PORT d (89:89:89) (109:109:109))
+        (PORT asdata (1383:1383:1383) (1393:1393:1393))
+        (PORT clrn (2051:2051:2051) (2038:2038:2038))
+        (PORT sclr (1318:1318:1318) (1351:1351:1351))
+        (PORT sload (937:937:937) (1028:1028:1028))
+        (PORT ena (4413:4413:4413) (4609:4609:4609))
+        (IOPATH (posedge clk) q (237:237:237) (237:237:237))
+        (IOPATH (negedge clrn) q (232:232:232) (232:232:232))
+      )
+    )
+    (TIMINGCHECK
+      (HOLD d (posedge clk) (189:189:189))
+      (HOLD sclr (posedge clk) (189:189:189))
+      (HOLD sload (posedge clk) (189:189:189))
+      (HOLD asdata (posedge clk) (189:189:189))
+      (HOLD ena (posedge clk) (189:189:189))
+    )
+  )
+)
